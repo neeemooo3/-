@@ -1,0 +1,6 @@
+{
+  "name": "إسعاف – تعلّم، استعد، أنقذ حياة",
+  "description": "منصة عربية شاملة وميسّرة للتوعية بالإسعافات الأولية وتعليم جميع فئات المجتمع كيفية التصرف الصحيح في حالات الطوارئ بطريقة بسيطة وآمنة وسهلة الوصول.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
